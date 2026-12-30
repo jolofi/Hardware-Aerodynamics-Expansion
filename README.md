@@ -1,18 +1,25 @@
-# Hardware-Aerodynamics-Expansion
+# Reference voltage PCB and nosecone for the EEEBot
 
-Hardware and Aerodynamics Expansion
+First-year group project at the University of Nottingham (team of 4). This repository holds my two parts: a small printed circuit board and a front nosecone.
 
-This repository contains the mechanical and electrical design files for a Continuing Professional Development project at the University of Nottingham. The project encompasses custom aerodynamic surfacing and printed circuit board development.
+## PCB (KiCad)
 
-Aerodynamic Surfacing
+![3D view of the board](CPD%203d%20view.png)
 
-- Designed a performance enhancing front nosecone assembly using Autodesk Inventor.
-- Incorporated a swept main plane, secondary flaps, and vertical endplates into the CAD model.
-- Engineered the assembly geometry to optimize airflow and increase front tyre ground effect during cornering.
+- Two-layer board, 55 x 31 mm
+- An 840 ohm / 560 ohm divider, designed to give about 2.0 V from a 5 V supply
+- An LM358 op-amp wired as a unity-gain buffer after the divider
+- One ceramic and one electrolytic capacitor for supply decoupling
+- Screw terminal for VIN, VOUT and GND
 
-Printed Circuit Board Design
+## Nosecone (Autodesk Inventor)
 
-- Developed a highly size efficient custom printed circuit board using KiCad schematic capture and layout tools.
-- Integrated a stable voltage divider and gain amplifier circuit directly into the board architecture.
-- Selected and routed surface mount resistors alongside ceramic and electrolytic decoupling capacitors.
-- Designed the electrical layout to create a stable reference voltage while actively mitigating high frequency electrical noise.
+A front nosecone with a swept main plane and endplates, 3D-printed and fitted to the robot. Its effect on airflow was not measured.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `CPD schematic.kicad_sch` | Schematic |
+| `CPD PCB kicad.kicad_pcb` | Board layout |
+| `frontpartofcar2.ipt`, `frontpartofcar2.stl` | Nosecone CAD and print file |
